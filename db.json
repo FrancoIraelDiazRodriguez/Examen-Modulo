@@ -1,0 +1,12 @@
+{
+  "servers": [
+    {
+      "id": "1",
+      "nombre": "asus-200",
+      "cpu": 2,
+      "ram": 4,
+      "almacenamiento": "SSD"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

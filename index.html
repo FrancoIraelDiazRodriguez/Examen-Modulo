@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>>TechSpecs Manager</title>
+	<link rel="stylesheet" href="css/styles.css">
+</head>
+
+
+
+<body>
+
+	<header>
+		<h1>TechSpecs Manager</h1>
+	</header>
+	<main class="contenedor">
+		<section class="panel_formulario">
+			<form id="form_server">
+				<div class="campo">
+					<label for="nombre">Nombre</label>
+					<input type="text" name="nombre" id="nombre" placeholder="Nombre del servidor">
+				</div>
+				<div class="campo">
+					<label for="cpu">Núcleos del Procesador(CPU)</label>
+					<input type="number" name="CPU" min="2" value = "2" id="cpu" placeholder="Cantidad de núcleos">
+				</div>
+				<div class="campo">
+					<label for="ram">Memoria RAM</label>
+					<input type="number" name="RAM" min="4" value="4" id="ram" placeholder="Cantidad de GB de Ram">
+				</div>
+				<div class="campo">
+					<label for="almacenamiento">Almacenamiento</label>
+                    <select id="almacenamiento">
+                        <option value="">-- Seleccionar --</option>
+                        <option value="SSD">SSD</option>
+                        <option value="HDD">HDD</option>
+                    </select>
+				</div>
+				<div class="campo">
+					<label for="presupuesto">Presupuesto (€)</label>
+					<input type="number" name="presupuesto" id="presupuesto" min="0" placeholder="Máximo 700 euros">
+				</div>
+				<button type="submit">Guardar</button>
+			</form>
+		</section>
+		<section class="panel_tarjetas">
+            <h2>Servidores Registrados</h2>
+            <div id="lista_servers"></div>
+        </section>
+	</main>
+	 <footer>
+        <p>Registro de Servidores &copy; 2026</p>
+        <p>Sistema de gestion de Servidores</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script defer src="js/app.js"></script>
+</body>
+</html>
